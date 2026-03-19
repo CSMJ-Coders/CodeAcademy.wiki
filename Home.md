@@ -1,7 +1,7 @@
 # Inicio
 
 ## Descripción de la aplicación
-Plataforma web desarrollada con Django y base de datos PostgreSQL para la comercialización de cursos digitales y ebooks. El sistema cuenta con un sistema de login, una sección para el usuario final (donde interactúa con los productos) y un panel de administrador.
+Digital Academy es una plataforma web desarrollada con Django y PostgreSQL para la comercialización segura de contenido educativo (cursos en video y ebooks). A diferencia de un CRUD básico, el sistema cuenta con una arquitectura orientada a servicios, protección de archivos digitales contra descargas no autorizadas, y un panel especializado para la gestión de productos.
 
 ## Integrantes del equipo
 * Camilo Álvarez Villegas
