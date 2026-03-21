@@ -1,9 +1,9 @@
 # Guía de estilo de programación
 
-Para garantizar que el equipo hable con una sola voz y el código sea consistente, hemos definido la siguiente guía de estilo:
+Para garantizar que el código sea profesional y consistente, seguimos estas reglas:
 
-* **Estándar base:** Utilizaremos las convenciones de estilo PEP 8 para Python.
-* **Nomenclatura:** * Las clases (Modelos) deben escribirse en `CamelCase` (ej. `CursoDigital`, `Ebook`).
-  * Las funciones y variables deben escribirse en `snake_case` (ej. `calcular_total()`, `precio_descuento`).
-* **Autoría:** Es obligatorio colocar la información del autor del código en la parte de arriba de cada archivo como un comentario.
-* **Buenas prácticas:** Todo el código debe aplicar los principios DRY (Don't Repeat Yourself) y ETC (Easier to Change).
+* **Estándar base:** Convenciones PEP 8 para Python.
+* **Nomenclatura de Modelos:** Uso de `CamelCase` para clases y `snake_case` para variables y funciones.
+* **Definición de Estados y Tipos:** Se debe utilizar siempre la clase `TextChoices` de Django (ej. `class EstadoProducto(models.TextChoices)`) para evitar errores tipográficos en los estados.
+* **Autoría:** Cada archivo debe incluir el nombre del autor en la parte superior.
+* **Ejecución de pruebas:** Cualquier formateo de código, test o linting debe ejecutarse obligatoriamente dentro del contenedor web usando `docker-compose exec web [comando]`.
