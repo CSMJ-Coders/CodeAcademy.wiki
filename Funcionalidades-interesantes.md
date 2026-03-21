@@ -1,23 +1,19 @@
 # Funcionalidades interesantes
 
-La aplicación contiene 4 funcionalidades que van más allá del tradicional crear, editar, borrar y leer (CRUD).
+La plataforma implementa medidas de negocio avanzadas que superan un CRUD tradicional:
 
-1. **Búsqueda de productos por nombre**
-   * **Descripción:** Permite a los usuarios filtrar rápidamente cursos y ebooks por su título.
-   * **Archivo de implementación:** `[Ruta del archivo, ej: productos/views.py]`
-   * **Línea de inicio:** `[Ej: Línea 42]`
+1. **Descarga protegida de archivos (Seguridad)**
+   * **Descripción:** Sistema que intercepta la petición, verifica en la base de datos si el usuario pagó la orden y solo entonces sirve el archivo mediante `FileResponse`.
+   * **Archivo de implementación:** `[Ruta del archivo]` | **Línea de inicio:** `[Línea X]`
 
-2. **Ver top 3 productos más vendidos**
-   * **Descripción:** Un widget dinámico en la página de inicio que destaca los cursos o ebooks con más ventas.
-   * **Archivo de implementación:** `[Ruta del archivo]`
-   * **Línea de inicio:** `[Línea X]`
+2. **Sistema Anti-piratería (Límite de descargas)**
+   * **Descripción:** Funcionalidad que bloquea las descargas si el usuario supera el límite máximo permitido (ej. 5 veces), evitando que compartan la cuenta.
+   * **Archivo de implementación:** `[Ruta del archivo]` | **Línea de inicio:** `[Línea X]`
 
-3. **Generar en PDF la factura de venta**
-   * **Descripción:** Tras la compra, el sistema genera automáticamente un recibo en formato PDF para el usuario.
-   * **Archivo de implementación:** `[Ruta del archivo]`
-   * **Línea de inicio:** `[Línea X]`
+3. **Acceso a Preview Gratuito (Marketing)**
+   * **Descripción:** El sistema permite marcar ciertos contenidos con el flag `es_preview = True`, permitiendo a usuarios no registrados consumirlos como "muestra gratis".
+   * **Archivo de implementación:** `[Ruta del archivo]` | **Línea de inicio:** `[Línea X]`
 
-4. **Ver top 4 productos más comentados**
-   * **Descripción:** Sección que muestra los productos que han generado más interacción y reseñas por parte de los estudiantes.
-   * **Archivo de implementación:** `[Ruta del archivo]`
-   * **Línea de inicio:** `[Línea X]`
+4. **Panel de Instructor y Control de Acceso**
+   * **Descripción:** Dashboard especializado para usuarios con rol `es_instructor=True`. Permite gestionar productos, ver estadísticas y controlar accesos.
+   * **Archivo de implementación:** `[Ruta del archivo]` | **Línea de inicio:** `[Línea X]`
