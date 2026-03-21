@@ -13,3 +13,7 @@ La plataforma implementa medidas de negocio avanzadas que superan un CRUD tradic
 3. **Acceso a Preview Gratuito (Marketing)**
    * **Descripción:** El sistema permite marcar ciertos contenidos con el flag `es_preview = True`, permitiendo a usuarios no registrados consumirlos como "muestra gratis".
    * **Archivo de implementación:** `[Ruta del archivo]` | **Línea de inicio:** `[Línea X]`
+
+4. **Seguimiento de Progreso y Emisión de Certificados PDF**
+   * **Descripción:** El sistema rastrea el porcentaje de consumo del usuario (qué videos ha marcado como vistos o qué capítulos del ebook ha descargado). Al alcanzar el 100% de progreso en un curso, el sistema genera automáticamente un certificado de finalización en PDF con el nombre del estudiante.
+   * **Archivo de implementación:** `[Ruta del archivo, ej: consumo/services.py]` | **Línea de inicio:** `[Línea X]`
