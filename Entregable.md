@@ -1,16 +1,39 @@
 # Entregable # 1 – Arquitectura MVC
 
 ## 1. Identidad del Equipo
-* **Nombre del equipo:** [Escribe aquí el nombre de tu equipo]
-* **Logo:** ![Logo del equipo]([URL_DE_TU_IMAGEN_AQUI])
+* **Nombre del equipo:** CSMJ
+* **Logo:** 
+<img width="1000" height="300" alt="CSMJ Logo" src="https://github.com/user-attachments/assets/6f1d6f0a-7294-41f9-a7de-13082a4f5895" />
 
-## 2. Modelo verbal definitivo
-* **Proyecto:** Plataforma web (Digital Academy) para la venta y consumo seguro de contenido educativo digital.
-* **Público Objetivo:** [Define aquí tu público, ej: Profesionales en formación continua que buscan cursos cortos y aplicables, o Estudiantes que buscan reforzar conocimientos].
-* **Diferenciador:** [Escribe aquí por qué tu app es única, ej: Cursos enfocados 100% en el mercado latinoamericano con material complementario exclusivo].
-* **Modelo de Negocio:** [Explica aquí si es un Marketplace donde cualquier instructor sube cursos, o si ustedes producen el contenido exclusivo].
-* **Tipos de Contenido:** Comercializaremos cursos en video, libros digitales (eBooks) en PDF y material de apoyo descargable.
-* **Actores involucrados:** Estudiantes (compradores), Instructores/Administradores (creadores) y el Sistema.
+
+## 2. Modelo Verbal Definitivo
+
+**Proyecto:**
+Desarrollo de "Code Academy", una plataforma web transaccional y segura para la comercialización y consumo de contenido educativo digital, específicamente cursos en video y libros electrónicos (eBooks).
+
+**Modelo de Negocio:**
+El sistema opera bajo un modelo B2C centralizado. A diferencia de un *marketplace* abierto (como Udemy), nuestra plataforma actúa como el único proveedor y curador del catálogo. Los administradores del sistema son los únicos autorizados para crear, publicar y gestionar el contenido digital, garantizando un estándar de calidad premium en todos los productos.
+
+**Público Objetivo:**
+Dirigido a estudiantes universitarios y profesionales de tecnología en Latinoamérica que buscan formación continua, especializada y en español, a través de formatos cortos (eBooks técnicos y cursos directos al grano) sin tener que pagar costosas suscripciones mensuales.
+
+**Diferenciador (Propuesta de Valor):**
+Nuestro diferenciador radica en la **curaduría estricta del contenido y la experiencia unificada**. Al ser dueños de todo el catálogo, ofrecemos un ecosistema cerrado y libre de "contenido basura". Además, la plataforma no solo vende el archivo, sino que incluye un visor/reproductor integrado que rastrea el progreso exacto del estudiante y emite certificados automáticos de finalización.
+
+**Alcance del Sistema:**
+El sistema permitirá el registro y autenticación de usuarios, navegación por un catálogo categorizado, simulación de un carrito de compras, y una pasarela de pago simulada. Una vez adquirido el producto, el sistema habilitará el consumo del contenido mediante un panel de estudiante protegido con límites de descarga (sistema anti-piratería) y seguimiento de progreso.
+
+**Tipos de Contenido Comercializado:**
+* **eBooks:** Archivos protegidos en formato PDF/ePub, con límite de descargas.
+* **Cursos Digitales:** Contenido en video (MP4) visualizable únicamente dentro de la plataforma (no descargable por URL directa).
+
+**Actores Involucrados:**
+1. **Estudiante (Cliente):** Usuario final que explora el catálogo, realiza compras, consume el contenido, deja reseñas y descarga sus certificados.
+2. **Administrador:** Personal interno de la plataforma encargado de gestionar el catálogo, subir los archivos físicos, crear cupones de descuento y revisar las métricas de ventas.
+3. **Sistema:** Encargado de aplicar las reglas de negocio, validar la seguridad de las descargas, calcular precios/descuentos, trackear el progreso y proteger las rutas.
+
+**Beneficio de la Propuesta:**
+Proveer un entorno educativo digital seguro, de alta calidad y sin fricciones, que protege la propiedad intelectual de los creadores mediante la limitación de descargas y urls protegidas, a la vez que ofrece al cliente final una experiencia de aprendizaje fluida y gamificada con certificados.
 
 ## 3. Diagramas
 ### Diagrama de clases
@@ -24,4 +47,4 @@
 
 ## 4. Diagrama de arquitectura
 Diagrama de la arquitectura MVT del proyecto.
-![Diagrama de arquitectura MVT]([URL_DE_TU_IMAGEN_AQUI])
+<img width="1157" height="375" alt="mvt cursos drawio" src="https://github.com/user-attachments/assets/4737d85f-2e1e-444a-bcb9-518a62b644e5" />
