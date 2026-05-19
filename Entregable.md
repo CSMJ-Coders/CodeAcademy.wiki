@@ -59,7 +59,7 @@ Diagrama de la arquitectura MVT del proyecto.
 
 
 ### Diagrama de Arquitectura
-<img width="2200" height="800" alt="arquitectura actualizado" src="https://github.com/user-attachments/assets/c8d86089-3127-481d-992f-24d1c01659bf" />
+<img width="2200" height="500" alt="arquitectura actualizado" src="https://github.com/user-attachments/assets/c8d86089-3127-481d-992f-24d1c01659bf" />
 
 ## Despliegue
 ### Frontend
