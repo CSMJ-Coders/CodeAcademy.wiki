@@ -73,3 +73,9 @@ Ahí aparecerá NOT FOUND, directamente en el siguiente link se podrá ver en fo
 https://code-academy-338552219192.us-east1.run.app/api/products/
 
 Nota: No fue posible usar el dominio gratuito .tk que recomendaste, ya que esa página está bajo demanda y aparentemente no funciona más.
+
+### Base de Datos
+
+Usamos Neon.Tech como base de datos PostgreSQL en nube.
+
+<img width="1500" height="600" alt="image" src="https://github.com/user-attachments/assets/49be2e14-cf6a-438a-af5b-b3c2a718572e" />
