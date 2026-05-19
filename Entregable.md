@@ -60,3 +60,16 @@ Diagrama de la arquitectura MVT del proyecto.
 
 ### Diagrama de Arquitectura
 <img width="3000" height="800" alt="arquitectura actualizado" src="https://github.com/user-attachments/assets/c8d86089-3127-481d-992f-24d1c01659bf" />
+
+## Despliegue
+### Frontend
+https://code-academy-frontend-338552219192.us-east1.run.app
+
+### Backend
+https://code-academy-338552219192.us-east1.run.app
+
+Ahí aparecerá NOT FOUND, directamente en el siguiente link se podrá ver en formato JSON los productos disponibles:
+
+https://code-academy-338552219192.us-east1.run.app/api/products/
+
+Nota: No fue posible usar el dominio gratuito .tk que recomendaste, ya que esa página está bajo demanda y aparentemente no funciona más.
