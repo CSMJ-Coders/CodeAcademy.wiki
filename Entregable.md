@@ -48,3 +48,15 @@ Proveer un entorno educativo digital seguro, de alta calidad y sin fricciones, q
 ## 4. Diagrama de arquitectura
 Diagrama de la arquitectura MVT del proyecto.
 <img width="1157" height="375" alt="mvt cursos drawio" src="https://github.com/user-attachments/assets/4737d85f-2e1e-444a-bcb9-518a62b644e5" />
+
+---
+
+# Entregable # 2
+
+## Modificación Diagramas 
+### Diagrama de clases
+<img width="2200" height="800" alt="clases actualizado" src="https://github.com/user-attachments/assets/a138fd85-2176-485f-82a9-ecd741cb0ace" />
+
+
+### Diagrama de Arquitectura
+<img width="3000" height="800" alt="arquitectura actualizado" src="https://github.com/user-attachments/assets/c8d86089-3127-481d-992f-24d1c01659bf" />
